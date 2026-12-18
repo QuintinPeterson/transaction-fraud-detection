@@ -1,0 +1,649 @@
+cutoff,caught,missed,false_alarms,cleared,model,data
+0.001,352,26,16585,210017,Logistic regression,cross-validation
+0.002,336,42,6682,219920,Logistic regression,cross-validation
+0.003,334,44,3661,222941,Logistic regression,cross-validation
+0.004,332,46,2212,224390,Logistic regression,cross-validation
+0.005,331,47,1455,225147,Logistic regression,cross-validation
+0.006,329,49,1060,225542,Logistic regression,cross-validation
+0.007,328,50,825,225777,Logistic regression,cross-validation
+0.008,327,51,658,225944,Logistic regression,cross-validation
+0.009,326,52,528,226074,Logistic regression,cross-validation
+0.01,326,52,465,226137,Logistic regression,cross-validation
+0.02,317,61,230,226372,Logistic regression,cross-validation
+0.03,311,67,176,226426,Logistic regression,cross-validation
+0.04,310,68,140,226462,Logistic regression,cross-validation
+0.05,306,72,117,226485,Logistic regression,cross-validation
+0.06,300,78,105,226497,Logistic regression,cross-validation
+0.07,298,80,97,226505,Logistic regression,cross-validation
+0.08,294,84,92,226510,Logistic regression,cross-validation
+0.09,294,84,91,226511,Logistic regression,cross-validation
+0.1,292,86,88,226514,Logistic regression,cross-validation
+0.11,290,88,86,226516,Logistic regression,cross-validation
+0.12,287,91,81,226521,Logistic regression,cross-validation
+0.13,286,92,78,226524,Logistic regression,cross-validation
+0.14,285,93,76,226526,Logistic regression,cross-validation
+0.15,283,95,76,226526,Logistic regression,cross-validation
+0.16,281,97,75,226527,Logistic regression,cross-validation
+0.17,280,98,73,226529,Logistic regression,cross-validation
+0.18,277,101,73,226529,Logistic regression,cross-validation
+0.19,275,103,72,226530,Logistic regression,cross-validation
+0.2,272,106,72,226530,Logistic regression,cross-validation
+0.21,268,110,70,226532,Logistic regression,cross-validation
+0.22,265,113,69,226533,Logistic regression,cross-validation
+0.23,263,115,69,226533,Logistic regression,cross-validation
+0.24,262,116,68,226534,Logistic regression,cross-validation
+0.25,261,117,66,226536,Logistic regression,cross-validation
+0.26,259,119,64,226538,Logistic regression,cross-validation
+0.27,257,121,64,226538,Logistic regression,cross-validation
+0.28,257,121,63,226539,Logistic regression,cross-validation
+0.29,256,122,62,226540,Logistic regression,cross-validation
+0.3,254,124,60,226542,Logistic regression,cross-validation
+0.31,254,124,58,226544,Logistic regression,cross-validation
+0.32,253,125,58,226544,Logistic regression,cross-validation
+0.33,251,127,57,226545,Logistic regression,cross-validation
+0.34,251,127,55,226547,Logistic regression,cross-validation
+0.35,250,128,53,226549,Logistic regression,cross-validation
+0.36,248,130,53,226549,Logistic regression,cross-validation
+0.37,245,133,50,226552,Logistic regression,cross-validation
+0.38,243,135,50,226552,Logistic regression,cross-validation
+0.39,240,138,50,226552,Logistic regression,cross-validation
+0.4,239,139,49,226553,Logistic regression,cross-validation
+0.41,239,139,47,226555,Logistic regression,cross-validation
+0.42,237,141,45,226557,Logistic regression,cross-validation
+0.43,237,141,43,226559,Logistic regression,cross-validation
+0.44,236,142,42,226560,Logistic regression,cross-validation
+0.45,234,144,41,226561,Logistic regression,cross-validation
+0.46,232,146,40,226562,Logistic regression,cross-validation
+0.47,232,146,39,226563,Logistic regression,cross-validation
+0.48,230,148,38,226564,Logistic regression,cross-validation
+0.49,230,148,37,226565,Logistic regression,cross-validation
+0.5,229,149,37,226565,Logistic regression,cross-validation
+0.51,229,149,37,226565,Logistic regression,cross-validation
+0.52,228,150,37,226565,Logistic regression,cross-validation
+0.53,228,150,36,226566,Logistic regression,cross-validation
+0.54,227,151,36,226566,Logistic regression,cross-validation
+0.55,226,152,36,226566,Logistic regression,cross-validation
+0.56,226,152,36,226566,Logistic regression,cross-validation
+0.57,225,153,36,226566,Logistic regression,cross-validation
+0.58,224,154,35,226567,Logistic regression,cross-validation
+0.59,224,154,35,226567,Logistic regression,cross-validation
+0.6,222,156,35,226567,Logistic regression,cross-validation
+0.61,222,156,33,226569,Logistic regression,cross-validation
+0.62,220,158,33,226569,Logistic regression,cross-validation
+0.63,218,160,32,226570,Logistic regression,cross-validation
+0.64,216,162,32,226570,Logistic regression,cross-validation
+0.65,213,165,32,226570,Logistic regression,cross-validation
+0.66,213,165,32,226570,Logistic regression,cross-validation
+0.67,212,166,31,226571,Logistic regression,cross-validation
+0.68,211,167,31,226571,Logistic regression,cross-validation
+0.69,211,167,30,226572,Logistic regression,cross-validation
+0.7,210,168,29,226573,Logistic regression,cross-validation
+0.71,210,168,29,226573,Logistic regression,cross-validation
+0.72,209,169,29,226573,Logistic regression,cross-validation
+0.73,208,170,28,226574,Logistic regression,cross-validation
+0.74,206,172,28,226574,Logistic regression,cross-validation
+0.75,206,172,28,226574,Logistic regression,cross-validation
+0.76,205,173,28,226574,Logistic regression,cross-validation
+0.77,204,174,28,226574,Logistic regression,cross-validation
+0.78,204,174,28,226574,Logistic regression,cross-validation
+0.79,203,175,28,226574,Logistic regression,cross-validation
+0.8,202,176,28,226574,Logistic regression,cross-validation
+0.81,196,182,28,226574,Logistic regression,cross-validation
+0.82,194,184,28,226574,Logistic regression,cross-validation
+0.83,193,185,28,226574,Logistic regression,cross-validation
+0.84,193,185,28,226574,Logistic regression,cross-validation
+0.85,190,188,28,226574,Logistic regression,cross-validation
+0.86,190,188,27,226575,Logistic regression,cross-validation
+0.87,190,188,27,226575,Logistic regression,cross-validation
+0.88,188,190,27,226575,Logistic regression,cross-validation
+0.89,186,192,27,226575,Logistic regression,cross-validation
+0.9,182,196,27,226575,Logistic regression,cross-validation
+0.91,180,198,27,226575,Logistic regression,cross-validation
+0.92,177,201,27,226575,Logistic regression,cross-validation
+0.93,173,205,27,226575,Logistic regression,cross-validation
+0.94,170,208,27,226575,Logistic regression,cross-validation
+0.95,164,214,27,226575,Logistic regression,cross-validation
+0.96,162,216,27,226575,Logistic regression,cross-validation
+0.97,155,223,26,226576,Logistic regression,cross-validation
+0.98,149,229,26,226576,Logistic regression,cross-validation
+0.99,137,241,23,226579,Logistic regression,cross-validation
+0.001,82,13,3196,53455,Logistic regression,test
+0.002,82,13,1212,55439,Logistic regression,test
+0.003,78,17,680,55971,Logistic regression,test
+0.004,78,17,402,56249,Logistic regression,test
+0.005,78,17,278,56373,Logistic regression,test
+0.006,78,17,177,56474,Logistic regression,test
+0.007,76,19,123,56528,Logistic regression,test
+0.008,75,20,106,56545,Logistic regression,test
+0.009,75,20,93,56558,Logistic regression,test
+0.01,75,20,83,56568,Logistic regression,test
+0.02,75,20,42,56609,Logistic regression,test
+0.03,75,20,26,56625,Logistic regression,test
+0.04,74,21,20,56631,Logistic regression,test
+0.05,72,23,17,56634,Logistic regression,test
+0.06,72,23,15,56636,Logistic regression,test
+0.07,72,23,15,56636,Logistic regression,test
+0.08,72,23,15,56636,Logistic regression,test
+0.09,70,25,15,56636,Logistic regression,test
+0.1,70,25,14,56637,Logistic regression,test
+0.11,70,25,14,56637,Logistic regression,test
+0.12,70,25,14,56637,Logistic regression,test
+0.13,69,26,14,56637,Logistic regression,test
+0.14,69,26,13,56638,Logistic regression,test
+0.15,69,26,13,56638,Logistic regression,test
+0.16,68,27,13,56638,Logistic regression,test
+0.17,67,28,13,56638,Logistic regression,test
+0.18,66,29,13,56638,Logistic regression,test
+0.19,66,29,13,56638,Logistic regression,test
+0.2,65,30,13,56638,Logistic regression,test
+0.21,65,30,13,56638,Logistic regression,test
+0.22,65,30,13,56638,Logistic regression,test
+0.23,65,30,13,56638,Logistic regression,test
+0.24,64,31,13,56638,Logistic regression,test
+0.25,62,33,13,56638,Logistic regression,test
+0.26,61,34,13,56638,Logistic regression,test
+0.27,61,34,13,56638,Logistic regression,test
+0.28,61,34,12,56639,Logistic regression,test
+0.29,61,34,12,56639,Logistic regression,test
+0.3,61,34,12,56639,Logistic regression,test
+0.31,61,34,11,56640,Logistic regression,test
+0.32,61,34,11,56640,Logistic regression,test
+0.33,61,34,11,56640,Logistic regression,test
+0.34,59,36,11,56640,Logistic regression,test
+0.35,59,36,11,56640,Logistic regression,test
+0.36,59,36,11,56640,Logistic regression,test
+0.37,59,36,11,56640,Logistic regression,test
+0.38,59,36,10,56641,Logistic regression,test
+0.39,58,37,10,56641,Logistic regression,test
+0.4,58,37,10,56641,Logistic regression,test
+0.41,58,37,10,56641,Logistic regression,test
+0.42,57,38,10,56641,Logistic regression,test
+0.43,56,39,10,56641,Logistic regression,test
+0.44,56,39,10,56641,Logistic regression,test
+0.45,56,39,10,56641,Logistic regression,test
+0.46,56,39,10,56641,Logistic regression,test
+0.47,56,39,10,56641,Logistic regression,test
+0.48,55,40,10,56641,Logistic regression,test
+0.49,55,40,10,56641,Logistic regression,test
+0.5,55,40,10,56641,Logistic regression,test
+0.51,55,40,10,56641,Logistic regression,test
+0.52,55,40,10,56641,Logistic regression,test
+0.53,55,40,10,56641,Logistic regression,test
+0.54,55,40,10,56641,Logistic regression,test
+0.55,55,40,10,56641,Logistic regression,test
+0.56,55,40,10,56641,Logistic regression,test
+0.57,55,40,10,56641,Logistic regression,test
+0.58,54,41,10,56641,Logistic regression,test
+0.59,53,42,10,56641,Logistic regression,test
+0.6,53,42,10,56641,Logistic regression,test
+0.61,53,42,9,56642,Logistic regression,test
+0.62,52,43,9,56642,Logistic regression,test
+0.63,51,44,9,56642,Logistic regression,test
+0.64,51,44,9,56642,Logistic regression,test
+0.65,51,44,9,56642,Logistic regression,test
+0.66,51,44,9,56642,Logistic regression,test
+0.67,50,45,9,56642,Logistic regression,test
+0.68,49,46,9,56642,Logistic regression,test
+0.69,49,46,9,56642,Logistic regression,test
+0.7,49,46,9,56642,Logistic regression,test
+0.71,48,47,9,56642,Logistic regression,test
+0.72,48,47,9,56642,Logistic regression,test
+0.73,48,47,9,56642,Logistic regression,test
+0.74,48,47,9,56642,Logistic regression,test
+0.75,48,47,9,56642,Logistic regression,test
+0.76,48,47,9,56642,Logistic regression,test
+0.77,48,47,9,56642,Logistic regression,test
+0.78,47,48,9,56642,Logistic regression,test
+0.79,47,48,9,56642,Logistic regression,test
+0.8,46,49,9,56642,Logistic regression,test
+0.81,46,49,9,56642,Logistic regression,test
+0.82,46,49,9,56642,Logistic regression,test
+0.83,46,49,9,56642,Logistic regression,test
+0.84,45,50,9,56642,Logistic regression,test
+0.85,45,50,9,56642,Logistic regression,test
+0.86,45,50,9,56642,Logistic regression,test
+0.87,44,51,9,56642,Logistic regression,test
+0.88,43,52,9,56642,Logistic regression,test
+0.89,43,52,9,56642,Logistic regression,test
+0.9,43,52,9,56642,Logistic regression,test
+0.91,43,52,9,56642,Logistic regression,test
+0.92,41,54,9,56642,Logistic regression,test
+0.93,40,55,9,56642,Logistic regression,test
+0.94,40,55,9,56642,Logistic regression,test
+0.95,40,55,9,56642,Logistic regression,test
+0.96,38,57,8,56643,Logistic regression,test
+0.97,36,59,8,56643,Logistic regression,test
+0.98,34,61,7,56644,Logistic regression,test
+0.99,28,67,7,56644,Logistic regression,test
+0.001,377,1,203897,22705,Logistic regression + SMOTE,cross-validation
+0.002,376,2,196363,30239,Logistic regression + SMOTE,cross-validation
+0.003,376,2,189259,37343,Logistic regression + SMOTE,cross-validation
+0.004,376,2,182807,43795,Logistic regression + SMOTE,cross-validation
+0.005,376,2,176692,49910,Logistic regression + SMOTE,cross-validation
+0.006,376,2,171088,55514,Logistic regression + SMOTE,cross-validation
+0.007,376,2,165747,60855,Logistic regression + SMOTE,cross-validation
+0.008,376,2,160773,65829,Logistic regression + SMOTE,cross-validation
+0.009,376,2,156101,70501,Logistic regression + SMOTE,cross-validation
+0.01,376,2,151619,74983,Logistic regression + SMOTE,cross-validation
+0.02,374,4,117931,108671,Logistic regression + SMOTE,cross-validation
+0.03,374,4,96378,130224,Logistic regression + SMOTE,cross-validation
+0.04,372,6,81719,144883,Logistic regression + SMOTE,cross-validation
+0.05,370,8,70863,155739,Logistic regression + SMOTE,cross-validation
+0.06,368,10,62358,164244,Logistic regression + SMOTE,cross-validation
+0.07,368,10,55517,171085,Logistic regression + SMOTE,cross-validation
+0.08,366,12,49811,176791,Logistic regression + SMOTE,cross-validation
+0.09,366,12,44970,181632,Logistic regression + SMOTE,cross-validation
+0.1,365,13,40917,185685,Logistic regression + SMOTE,cross-validation
+0.11,362,16,37557,189045,Logistic regression + SMOTE,cross-validation
+0.12,361,17,34570,192032,Logistic regression + SMOTE,cross-validation
+0.13,361,17,31912,194690,Logistic regression + SMOTE,cross-validation
+0.14,361,17,29639,196963,Logistic regression + SMOTE,cross-validation
+0.15,361,17,27617,198985,Logistic regression + SMOTE,cross-validation
+0.16,361,17,25856,200746,Logistic regression + SMOTE,cross-validation
+0.17,360,18,24282,202320,Logistic regression + SMOTE,cross-validation
+0.18,359,19,22850,203752,Logistic regression + SMOTE,cross-validation
+0.19,359,19,21527,205075,Logistic regression + SMOTE,cross-validation
+0.2,359,19,20380,206222,Logistic regression + SMOTE,cross-validation
+0.21,358,20,19291,207311,Logistic regression + SMOTE,cross-validation
+0.22,357,21,18230,208372,Logistic regression + SMOTE,cross-validation
+0.23,356,22,17325,209277,Logistic regression + SMOTE,cross-validation
+0.24,356,22,16528,210074,Logistic regression + SMOTE,cross-validation
+0.25,355,23,15763,210839,Logistic regression + SMOTE,cross-validation
+0.26,355,23,15023,211579,Logistic regression + SMOTE,cross-validation
+0.27,355,23,14328,212274,Logistic regression + SMOTE,cross-validation
+0.28,355,23,13698,212904,Logistic regression + SMOTE,cross-validation
+0.29,354,24,13086,213516,Logistic regression + SMOTE,cross-validation
+0.3,354,24,12534,214068,Logistic regression + SMOTE,cross-validation
+0.31,352,26,11960,214642,Logistic regression + SMOTE,cross-validation
+0.32,350,28,11453,215149,Logistic regression + SMOTE,cross-validation
+0.33,350,28,10967,215635,Logistic regression + SMOTE,cross-validation
+0.34,349,29,10525,216077,Logistic regression + SMOTE,cross-validation
+0.35,349,29,10098,216504,Logistic regression + SMOTE,cross-validation
+0.36,349,29,9705,216897,Logistic regression + SMOTE,cross-validation
+0.37,348,30,9328,217274,Logistic regression + SMOTE,cross-validation
+0.38,348,30,8967,217635,Logistic regression + SMOTE,cross-validation
+0.39,347,31,8639,217963,Logistic regression + SMOTE,cross-validation
+0.4,347,31,8357,218245,Logistic regression + SMOTE,cross-validation
+0.41,347,31,8050,218552,Logistic regression + SMOTE,cross-validation
+0.42,347,31,7783,218819,Logistic regression + SMOTE,cross-validation
+0.43,347,31,7519,219083,Logistic regression + SMOTE,cross-validation
+0.44,347,31,7248,219354,Logistic regression + SMOTE,cross-validation
+0.45,346,32,7001,219601,Logistic regression + SMOTE,cross-validation
+0.46,345,33,6774,219828,Logistic regression + SMOTE,cross-validation
+0.47,343,35,6554,220048,Logistic regression + SMOTE,cross-validation
+0.48,343,35,6336,220266,Logistic regression + SMOTE,cross-validation
+0.49,343,35,6127,220475,Logistic regression + SMOTE,cross-validation
+0.5,343,35,5948,220654,Logistic regression + SMOTE,cross-validation
+0.51,343,35,5763,220839,Logistic regression + SMOTE,cross-validation
+0.52,343,35,5588,221014,Logistic regression + SMOTE,cross-validation
+0.53,343,35,5401,221201,Logistic regression + SMOTE,cross-validation
+0.54,343,35,5241,221361,Logistic regression + SMOTE,cross-validation
+0.55,342,36,5056,221546,Logistic regression + SMOTE,cross-validation
+0.56,342,36,4897,221705,Logistic regression + SMOTE,cross-validation
+0.57,342,36,4738,221864,Logistic regression + SMOTE,cross-validation
+0.58,342,36,4595,222007,Logistic regression + SMOTE,cross-validation
+0.59,342,36,4448,222154,Logistic regression + SMOTE,cross-validation
+0.6,342,36,4308,222294,Logistic regression + SMOTE,cross-validation
+0.61,342,36,4158,222444,Logistic regression + SMOTE,cross-validation
+0.62,342,36,4013,222589,Logistic regression + SMOTE,cross-validation
+0.63,342,36,3883,222719,Logistic regression + SMOTE,cross-validation
+0.64,342,36,3761,222841,Logistic regression + SMOTE,cross-validation
+0.65,342,36,3639,222963,Logistic regression + SMOTE,cross-validation
+0.66,342,36,3503,223099,Logistic regression + SMOTE,cross-validation
+0.67,342,36,3409,223193,Logistic regression + SMOTE,cross-validation
+0.68,339,39,3320,223282,Logistic regression + SMOTE,cross-validation
+0.69,338,40,3193,223409,Logistic regression + SMOTE,cross-validation
+0.7,338,40,3077,223525,Logistic regression + SMOTE,cross-validation
+0.71,338,40,2977,223625,Logistic regression + SMOTE,cross-validation
+0.72,338,40,2875,223727,Logistic regression + SMOTE,cross-validation
+0.73,338,40,2769,223833,Logistic regression + SMOTE,cross-validation
+0.74,338,40,2681,223921,Logistic regression + SMOTE,cross-validation
+0.75,338,40,2579,224023,Logistic regression + SMOTE,cross-validation
+0.76,338,40,2481,224121,Logistic regression + SMOTE,cross-validation
+0.77,338,40,2403,224199,Logistic regression + SMOTE,cross-validation
+0.78,337,41,2316,224286,Logistic regression + SMOTE,cross-validation
+0.79,336,42,2216,224386,Logistic regression + SMOTE,cross-validation
+0.8,335,43,2109,224493,Logistic regression + SMOTE,cross-validation
+0.81,335,43,2028,224574,Logistic regression + SMOTE,cross-validation
+0.82,335,43,1936,224666,Logistic regression + SMOTE,cross-validation
+0.83,335,43,1844,224758,Logistic regression + SMOTE,cross-validation
+0.84,335,43,1773,224829,Logistic regression + SMOTE,cross-validation
+0.85,335,43,1696,224906,Logistic regression + SMOTE,cross-validation
+0.86,334,44,1620,224982,Logistic regression + SMOTE,cross-validation
+0.87,334,44,1536,225066,Logistic regression + SMOTE,cross-validation
+0.88,331,47,1461,225141,Logistic regression + SMOTE,cross-validation
+0.89,330,48,1375,225227,Logistic regression + SMOTE,cross-validation
+0.9,330,48,1290,225312,Logistic regression + SMOTE,cross-validation
+0.91,330,48,1213,225389,Logistic regression + SMOTE,cross-validation
+0.92,330,48,1131,225471,Logistic regression + SMOTE,cross-validation
+0.93,328,50,1029,225573,Logistic regression + SMOTE,cross-validation
+0.94,328,50,926,225676,Logistic regression + SMOTE,cross-validation
+0.95,328,50,813,225789,Logistic regression + SMOTE,cross-validation
+0.96,327,51,698,225904,Logistic regression + SMOTE,cross-validation
+0.97,324,54,540,226062,Logistic regression + SMOTE,cross-validation
+0.98,321,57,393,226209,Logistic regression + SMOTE,cross-validation
+0.99,319,59,254,226348,Logistic regression + SMOTE,cross-validation
+0.001,95,0,52840,3811,Logistic regression + SMOTE,test
+0.002,95,0,51164,5487,Logistic regression + SMOTE,test
+0.003,95,0,49626,7025,Logistic regression + SMOTE,test
+0.004,95,0,48094,8557,Logistic regression + SMOTE,test
+0.005,95,0,46702,9949,Logistic regression + SMOTE,test
+0.006,94,1,45313,11338,Logistic regression + SMOTE,test
+0.007,94,1,43975,12676,Logistic regression + SMOTE,test
+0.008,94,1,42643,14008,Logistic regression + SMOTE,test
+0.009,93,2,41461,15190,Logistic regression + SMOTE,test
+0.01,93,2,40329,16322,Logistic regression + SMOTE,test
+0.02,93,2,31128,25523,Logistic regression + SMOTE,test
+0.03,92,3,25158,31493,Logistic regression + SMOTE,test
+0.04,92,3,21159,35492,Logistic regression + SMOTE,test
+0.05,91,4,18302,38349,Logistic regression + SMOTE,test
+0.06,91,4,16026,40625,Logistic regression + SMOTE,test
+0.07,90,5,14161,42490,Logistic regression + SMOTE,test
+0.08,90,5,12615,44036,Logistic regression + SMOTE,test
+0.09,89,6,11392,45259,Logistic regression + SMOTE,test
+0.1,88,7,10387,46264,Logistic regression + SMOTE,test
+0.11,88,7,9545,47106,Logistic regression + SMOTE,test
+0.12,88,7,8793,47858,Logistic regression + SMOTE,test
+0.13,88,7,8164,48487,Logistic regression + SMOTE,test
+0.14,88,7,7598,49053,Logistic regression + SMOTE,test
+0.15,88,7,7097,49554,Logistic regression + SMOTE,test
+0.16,87,8,6653,49998,Logistic regression + SMOTE,test
+0.17,87,8,6253,50398,Logistic regression + SMOTE,test
+0.18,86,9,5915,50736,Logistic regression + SMOTE,test
+0.19,86,9,5578,51073,Logistic regression + SMOTE,test
+0.2,86,9,5256,51395,Logistic regression + SMOTE,test
+0.21,86,9,4967,51684,Logistic regression + SMOTE,test
+0.22,86,9,4702,51949,Logistic regression + SMOTE,test
+0.23,86,9,4463,52188,Logistic regression + SMOTE,test
+0.24,86,9,4258,52393,Logistic regression + SMOTE,test
+0.25,86,9,4035,52616,Logistic regression + SMOTE,test
+0.26,85,10,3834,52817,Logistic regression + SMOTE,test
+0.27,85,10,3620,53031,Logistic regression + SMOTE,test
+0.28,85,10,3459,53192,Logistic regression + SMOTE,test
+0.29,84,11,3287,53364,Logistic regression + SMOTE,test
+0.3,84,11,3138,53513,Logistic regression + SMOTE,test
+0.31,84,11,2993,53658,Logistic regression + SMOTE,test
+0.32,83,12,2866,53785,Logistic regression + SMOTE,test
+0.33,83,12,2753,53898,Logistic regression + SMOTE,test
+0.34,83,12,2634,54017,Logistic regression + SMOTE,test
+0.35,83,12,2528,54123,Logistic regression + SMOTE,test
+0.36,83,12,2432,54219,Logistic regression + SMOTE,test
+0.37,83,12,2349,54302,Logistic regression + SMOTE,test
+0.38,83,12,2258,54393,Logistic regression + SMOTE,test
+0.39,83,12,2160,54491,Logistic regression + SMOTE,test
+0.4,83,12,2073,54578,Logistic regression + SMOTE,test
+0.41,83,12,2011,54640,Logistic regression + SMOTE,test
+0.42,83,12,1945,54706,Logistic regression + SMOTE,test
+0.43,83,12,1880,54771,Logistic regression + SMOTE,test
+0.44,83,12,1834,54817,Logistic regression + SMOTE,test
+0.45,83,12,1771,54880,Logistic regression + SMOTE,test
+0.46,83,12,1719,54932,Logistic regression + SMOTE,test
+0.47,83,12,1655,54996,Logistic regression + SMOTE,test
+0.48,83,12,1601,55050,Logistic regression + SMOTE,test
+0.49,83,12,1547,55104,Logistic regression + SMOTE,test
+0.5,83,12,1482,55169,Logistic regression + SMOTE,test
+0.51,83,12,1447,55204,Logistic regression + SMOTE,test
+0.52,83,12,1410,55241,Logistic regression + SMOTE,test
+0.53,83,12,1360,55291,Logistic regression + SMOTE,test
+0.54,83,12,1325,55326,Logistic regression + SMOTE,test
+0.55,83,12,1285,55366,Logistic regression + SMOTE,test
+0.56,83,12,1239,55412,Logistic regression + SMOTE,test
+0.57,83,12,1200,55451,Logistic regression + SMOTE,test
+0.58,83,12,1161,55490,Logistic regression + SMOTE,test
+0.59,83,12,1125,55526,Logistic regression + SMOTE,test
+0.6,83,12,1085,55566,Logistic regression + SMOTE,test
+0.61,83,12,1046,55605,Logistic regression + SMOTE,test
+0.62,83,12,1016,55635,Logistic regression + SMOTE,test
+0.63,83,12,979,55672,Logistic regression + SMOTE,test
+0.64,83,12,944,55707,Logistic regression + SMOTE,test
+0.65,83,12,905,55746,Logistic regression + SMOTE,test
+0.66,83,12,869,55782,Logistic regression + SMOTE,test
+0.67,83,12,835,55816,Logistic regression + SMOTE,test
+0.68,83,12,810,55841,Logistic regression + SMOTE,test
+0.69,83,12,783,55868,Logistic regression + SMOTE,test
+0.7,83,12,750,55901,Logistic regression + SMOTE,test
+0.71,83,12,717,55934,Logistic regression + SMOTE,test
+0.72,83,12,689,55962,Logistic regression + SMOTE,test
+0.73,82,13,665,55986,Logistic regression + SMOTE,test
+0.74,82,13,630,56021,Logistic regression + SMOTE,test
+0.75,82,13,609,56042,Logistic regression + SMOTE,test
+0.76,82,13,577,56074,Logistic regression + SMOTE,test
+0.77,82,13,560,56091,Logistic regression + SMOTE,test
+0.78,82,13,534,56117,Logistic regression + SMOTE,test
+0.79,81,14,514,56137,Logistic regression + SMOTE,test
+0.8,81,14,492,56159,Logistic regression + SMOTE,test
+0.81,81,14,476,56175,Logistic regression + SMOTE,test
+0.82,81,14,459,56192,Logistic regression + SMOTE,test
+0.83,81,14,444,56207,Logistic regression + SMOTE,test
+0.84,81,14,432,56219,Logistic regression + SMOTE,test
+0.85,81,14,417,56234,Logistic regression + SMOTE,test
+0.86,81,14,402,56249,Logistic regression + SMOTE,test
+0.87,80,15,376,56275,Logistic regression + SMOTE,test
+0.88,80,15,359,56292,Logistic regression + SMOTE,test
+0.89,80,15,340,56311,Logistic regression + SMOTE,test
+0.9,80,15,320,56331,Logistic regression + SMOTE,test
+0.91,80,15,297,56354,Logistic regression + SMOTE,test
+0.92,79,16,274,56377,Logistic regression + SMOTE,test
+0.93,78,17,255,56396,Logistic regression + SMOTE,test
+0.94,77,18,222,56429,Logistic regression + SMOTE,test
+0.95,76,19,195,56456,Logistic regression + SMOTE,test
+0.96,75,20,163,56488,Logistic regression + SMOTE,test
+0.97,75,20,115,56536,Logistic regression + SMOTE,test
+0.98,75,20,71,56580,Logistic regression + SMOTE,test
+0.99,75,20,48,56603,Logistic regression + SMOTE,test
+0.001,347,31,14647,211955,Random forest,cross-validation
+0.002,347,31,14647,211955,Random forest,cross-validation
+0.003,347,31,14647,211955,Random forest,cross-validation
+0.004,347,31,14647,211955,Random forest,cross-validation
+0.005,347,31,14647,211955,Random forest,cross-validation
+0.006,347,31,14647,211955,Random forest,cross-validation
+0.007,347,31,14647,211955,Random forest,cross-validation
+0.008,347,31,14647,211955,Random forest,cross-validation
+0.009,347,31,14647,211955,Random forest,cross-validation
+0.01,337,41,4084,222518,Random forest,cross-validation
+0.02,333,45,1767,224835,Random forest,cross-validation
+0.03,330,48,955,225647,Random forest,cross-validation
+0.04,326,52,608,225994,Random forest,cross-validation
+0.05,325,53,442,226160,Random forest,cross-validation
+0.06,325,53,349,226253,Random forest,cross-validation
+0.07,325,53,288,226314,Random forest,cross-validation
+0.08,323,55,242,226360,Random forest,cross-validation
+0.09,323,55,211,226391,Random forest,cross-validation
+0.1,322,56,183,226419,Random forest,cross-validation
+0.11,322,56,169,226433,Random forest,cross-validation
+0.12,322,56,148,226454,Random forest,cross-validation
+0.13,322,56,136,226466,Random forest,cross-validation
+0.14,321,57,123,226479,Random forest,cross-validation
+0.15,320,58,114,226488,Random forest,cross-validation
+0.16,320,58,104,226498,Random forest,cross-validation
+0.17,320,58,98,226504,Random forest,cross-validation
+0.18,320,58,96,226506,Random forest,cross-validation
+0.19,320,58,93,226509,Random forest,cross-validation
+0.2,319,59,91,226511,Random forest,cross-validation
+0.21,319,59,90,226512,Random forest,cross-validation
+0.22,318,60,83,226519,Random forest,cross-validation
+0.23,318,60,76,226526,Random forest,cross-validation
+0.24,318,60,75,226527,Random forest,cross-validation
+0.25,318,60,71,226531,Random forest,cross-validation
+0.26,317,61,70,226532,Random forest,cross-validation
+0.27,316,62,69,226533,Random forest,cross-validation
+0.28,316,62,68,226534,Random forest,cross-validation
+0.29,313,65,67,226535,Random forest,cross-validation
+0.3,313,65,66,226536,Random forest,cross-validation
+0.31,310,68,64,226538,Random forest,cross-validation
+0.32,308,70,64,226538,Random forest,cross-validation
+0.33,308,70,61,226541,Random forest,cross-validation
+0.34,308,70,61,226541,Random forest,cross-validation
+0.35,308,70,58,226544,Random forest,cross-validation
+0.36,307,71,57,226545,Random forest,cross-validation
+0.37,307,71,57,226545,Random forest,cross-validation
+0.38,306,72,55,226547,Random forest,cross-validation
+0.39,306,72,54,226548,Random forest,cross-validation
+0.4,304,74,53,226549,Random forest,cross-validation
+0.41,304,74,53,226549,Random forest,cross-validation
+0.42,304,74,53,226549,Random forest,cross-validation
+0.43,304,74,53,226549,Random forest,cross-validation
+0.44,303,75,52,226550,Random forest,cross-validation
+0.45,303,75,51,226551,Random forest,cross-validation
+0.46,301,77,50,226552,Random forest,cross-validation
+0.47,299,79,49,226553,Random forest,cross-validation
+0.48,299,79,49,226553,Random forest,cross-validation
+0.49,298,80,48,226554,Random forest,cross-validation
+0.5,296,82,47,226555,Random forest,cross-validation
+0.51,294,84,45,226557,Random forest,cross-validation
+0.52,292,86,45,226557,Random forest,cross-validation
+0.53,291,87,45,226557,Random forest,cross-validation
+0.54,291,87,45,226557,Random forest,cross-validation
+0.55,290,88,45,226557,Random forest,cross-validation
+0.56,290,88,44,226558,Random forest,cross-validation
+0.57,287,91,44,226558,Random forest,cross-validation
+0.58,287,91,40,226562,Random forest,cross-validation
+0.59,287,91,39,226563,Random forest,cross-validation
+0.6,286,92,39,226563,Random forest,cross-validation
+0.61,285,93,38,226564,Random forest,cross-validation
+0.62,285,93,37,226565,Random forest,cross-validation
+0.63,280,98,36,226566,Random forest,cross-validation
+0.64,277,101,35,226567,Random forest,cross-validation
+0.65,277,101,33,226569,Random forest,cross-validation
+0.66,275,103,33,226569,Random forest,cross-validation
+0.67,274,104,33,226569,Random forest,cross-validation
+0.68,272,106,31,226571,Random forest,cross-validation
+0.69,271,107,30,226572,Random forest,cross-validation
+0.7,269,109,30,226572,Random forest,cross-validation
+0.71,267,111,28,226574,Random forest,cross-validation
+0.72,264,114,28,226574,Random forest,cross-validation
+0.73,262,116,28,226574,Random forest,cross-validation
+0.74,261,117,28,226574,Random forest,cross-validation
+0.75,258,120,27,226575,Random forest,cross-validation
+0.76,256,122,27,226575,Random forest,cross-validation
+0.77,253,125,25,226577,Random forest,cross-validation
+0.78,252,126,24,226578,Random forest,cross-validation
+0.79,250,128,24,226578,Random forest,cross-validation
+0.8,245,133,23,226579,Random forest,cross-validation
+0.81,245,133,22,226580,Random forest,cross-validation
+0.82,239,139,22,226580,Random forest,cross-validation
+0.83,235,143,20,226582,Random forest,cross-validation
+0.84,228,150,19,226583,Random forest,cross-validation
+0.85,225,153,19,226583,Random forest,cross-validation
+0.86,221,157,19,226583,Random forest,cross-validation
+0.87,219,159,16,226586,Random forest,cross-validation
+0.88,216,162,16,226586,Random forest,cross-validation
+0.89,210,168,14,226588,Random forest,cross-validation
+0.9,208,170,11,226591,Random forest,cross-validation
+0.91,203,175,11,226591,Random forest,cross-validation
+0.92,196,182,9,226593,Random forest,cross-validation
+0.93,188,190,6,226596,Random forest,cross-validation
+0.94,176,202,6,226596,Random forest,cross-validation
+0.95,163,215,5,226597,Random forest,cross-validation
+0.96,140,238,4,226598,Random forest,cross-validation
+0.97,111,267,1,226601,Random forest,cross-validation
+0.98,78,300,1,226601,Random forest,cross-validation
+0.99,35,343,1,226601,Random forest,cross-validation
+0.001,84,11,3607,53044,Random forest,test
+0.002,84,11,3607,53044,Random forest,test
+0.003,84,11,3607,53044,Random forest,test
+0.004,84,11,3607,53044,Random forest,test
+0.005,84,11,3607,53044,Random forest,test
+0.006,84,11,3607,53044,Random forest,test
+0.007,84,11,3607,53044,Random forest,test
+0.008,84,11,3607,53044,Random forest,test
+0.009,84,11,3607,53044,Random forest,test
+0.01,82,13,991,55660,Random forest,test
+0.02,81,14,391,56260,Random forest,test
+0.03,79,16,230,56421,Random forest,test
+0.04,79,16,149,56502,Random forest,test
+0.05,79,16,107,56544,Random forest,test
+0.06,78,17,75,56576,Random forest,test
+0.07,78,17,59,56592,Random forest,test
+0.08,78,17,42,56609,Random forest,test
+0.09,77,18,34,56617,Random forest,test
+0.1,76,19,33,56618,Random forest,test
+0.11,76,19,26,56625,Random forest,test
+0.12,76,19,26,56625,Random forest,test
+0.13,76,19,23,56628,Random forest,test
+0.14,76,19,19,56632,Random forest,test
+0.15,76,19,18,56633,Random forest,test
+0.16,76,19,18,56633,Random forest,test
+0.17,75,20,18,56633,Random forest,test
+0.18,75,20,18,56633,Random forest,test
+0.19,74,21,17,56634,Random forest,test
+0.2,74,21,16,56635,Random forest,test
+0.21,74,21,16,56635,Random forest,test
+0.22,74,21,16,56635,Random forest,test
+0.23,74,21,16,56635,Random forest,test
+0.24,74,21,16,56635,Random forest,test
+0.25,74,21,16,56635,Random forest,test
+0.26,74,21,16,56635,Random forest,test
+0.27,74,21,16,56635,Random forest,test
+0.28,74,21,16,56635,Random forest,test
+0.29,74,21,16,56635,Random forest,test
+0.3,73,22,15,56636,Random forest,test
+0.31,73,22,15,56636,Random forest,test
+0.32,72,23,14,56637,Random forest,test
+0.33,72,23,14,56637,Random forest,test
+0.34,71,24,14,56637,Random forest,test
+0.35,71,24,13,56638,Random forest,test
+0.36,71,24,13,56638,Random forest,test
+0.37,71,24,13,56638,Random forest,test
+0.38,71,24,12,56639,Random forest,test
+0.39,71,24,11,56640,Random forest,test
+0.4,71,24,11,56640,Random forest,test
+0.41,71,24,11,56640,Random forest,test
+0.42,71,24,11,56640,Random forest,test
+0.43,71,24,10,56641,Random forest,test
+0.44,71,24,9,56642,Random forest,test
+0.45,71,24,9,56642,Random forest,test
+0.46,71,24,8,56643,Random forest,test
+0.47,71,24,8,56643,Random forest,test
+0.48,71,24,8,56643,Random forest,test
+0.49,70,25,7,56644,Random forest,test
+0.5,70,25,7,56644,Random forest,test
+0.51,70,25,6,56645,Random forest,test
+0.52,69,26,6,56645,Random forest,test
+0.53,69,26,6,56645,Random forest,test
+0.54,69,26,6,56645,Random forest,test
+0.55,69,26,6,56645,Random forest,test
+0.56,69,26,6,56645,Random forest,test
+0.57,69,26,6,56645,Random forest,test
+0.58,69,26,5,56646,Random forest,test
+0.59,69,26,5,56646,Random forest,test
+0.6,69,26,5,56646,Random forest,test
+0.61,69,26,5,56646,Random forest,test
+0.62,68,27,4,56647,Random forest,test
+0.63,67,28,4,56647,Random forest,test
+0.64,67,28,4,56647,Random forest,test
+0.65,67,28,4,56647,Random forest,test
+0.66,67,28,4,56647,Random forest,test
+0.67,67,28,4,56647,Random forest,test
+0.68,66,29,4,56647,Random forest,test
+0.69,64,31,4,56647,Random forest,test
+0.7,64,31,4,56647,Random forest,test
+0.71,64,31,3,56648,Random forest,test
+0.72,63,32,3,56648,Random forest,test
+0.73,63,32,3,56648,Random forest,test
+0.74,63,32,3,56648,Random forest,test
+0.75,62,33,3,56648,Random forest,test
+0.76,61,34,3,56648,Random forest,test
+0.77,61,34,3,56648,Random forest,test
+0.78,61,34,3,56648,Random forest,test
+0.79,61,34,3,56648,Random forest,test
+0.8,60,35,3,56648,Random forest,test
+0.81,57,38,3,56648,Random forest,test
+0.82,56,39,2,56649,Random forest,test
+0.83,56,39,2,56649,Random forest,test
+0.84,55,40,2,56649,Random forest,test
+0.85,54,41,1,56650,Random forest,test
+0.86,54,41,1,56650,Random forest,test
+0.87,50,45,1,56650,Random forest,test
+0.88,50,45,1,56650,Random forest,test
+0.89,47,48,1,56650,Random forest,test
+0.9,46,49,1,56650,Random forest,test
+0.91,44,51,1,56650,Random forest,test
+0.92,41,54,1,56650,Random forest,test
+0.93,36,59,1,56650,Random forest,test
+0.94,33,62,1,56650,Random forest,test
+0.95,29,66,1,56650,Random forest,test
+0.96,26,69,0,56651,Random forest,test
+0.97,24,71,0,56651,Random forest,test
+0.98,19,76,0,56651,Random forest,test
+0.99,12,83,0,56651,Random forest,test

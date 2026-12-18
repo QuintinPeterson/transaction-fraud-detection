@@ -1,74 +1,69 @@
-import pandas as pd
+from pathlib import Path
+
 import joblib
+import pandas as pd
+from sklearn.model_selection import StratifiedKFold, cross_val_predict
+
+from src.models.build_models import build_models
+from src.models.cost import best_cutoff, cutoff_table, total_cost
+from src.preprocessing.clean import load_data
 from src.preprocessing.split import split_data
-from src.preprocessing.scale import scale_data
-from src.preprocessing.resample import resample_data
-from src.models.train_model_control import train_model_control
-from src.models.train_model import train_model
-from src.models.predict_model import predict_model, predict_proba
-from src.models.evaluate_model import evaluate_model
-import matplotlib.pyplot as plt
-import seaborn as sns
-from sklearn.metrics import confusion_matrix
-from sklearn.model_selection import TunedThresholdClassifierCV
 
-# load dataset into a pandas Datafram named 'data'
-data = pd.read_csv("data/creditcard_fraud_detection.csv")
+DATA_PATH = "data/creditcard_fraud_detection.csv"
+REPORTS = Path("reports")
 
-# Initialize training and test data from split file
-X_train, X_test, y_train, y_test = split_data(data)
 
-# scale feature training data
-X_train_scaled, X_test_scaled, scaler = scale_data(X_train, X_test)
+def main():
+    data = load_data(DATA_PATH)
+    X_train, X_test, y_train, y_test = split_data(data)
+    print(f"Training on {len(X_train):,} transactions, testing on {len(X_test):,} "
+          f"({y_test.sum()} of them fraud)\n")
 
-# save scaler for scaling future real-time data
-joblib.dump(scaler, 'scaler.joblib')
+    folds = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+    tables, summary, trained = [], [], {}
 
-# resample all training data
-X_train_resampled, y_train_resampled = resample_data(X_train_scaled, y_train)
+    for name, model in build_models().items():
+        # Score the training data with cross-validation and pick the cutoff from those
+        # scores. The test set plays no part in choosing the cutoff or the model.
+        cv_scores = cross_val_predict(model, X_train, y_train, cv=folds, method="predict_proba")[:, 1]
+        cv_table = cutoff_table(y_train, cv_scores)
+        cutoff = best_cutoff(cv_table)
 
-# train control model for comparison
-#model_control = train_model_control(X_train, y_train)
+        # Retrain on all of the training data, then measure on the test set
+        model.fit(X_train, y_train)
+        test_table = cutoff_table(y_test, model.predict_proba(X_test)[:, 1])
+        trained[name] = model
 
-# predict control model
-#target_control_pred = predict_model(model_control, X_test)
-# accuracy of model on the testing set
-#accuracy_control, class_report_control =  evaluate_model(y_test, target_control_pred)
-#print(f"Accuracy BEFORE SMOTE: {accuracy_control}" "%\n")
+        tables.append(cv_table.assign(model=name, data="cross-validation"))
+        tables.append(test_table.assign(model=name, data="test"))
 
-# classification report to measure how well the model is performing
-#print("Classification Report BEFORE SMOTE:\n", class_report_control)
+        cv_row = cv_table[cv_table["cutoff"] == cutoff].iloc[0]
+        for label, c in [("default", 0.5), ("tuned", cutoff)]:
+            row = test_table[test_table["cutoff"] == c].iloc[0]
+            summary.append({
+                "model": name,
+                "setting": label,
+                "cutoff": c,
+                "caught": int(row["caught"]),
+                "missed": int(row["missed"]),
+                "false_alarms": int(row["false_alarms"]),
+                "test_cost": int(total_cost(row["missed"], row["false_alarms"])),
+                "cv_cost": int(total_cost(cv_row["missed"], cv_row["false_alarms"])) if label == "tuned" else None,
+            })
+        print(f"{name}: best cutoff {cutoff}")
 
-# train model with SMOTE
-model = train_model(X_train_resampled, y_train_resampled)
+    summary = pd.DataFrame(summary)
+    REPORTS.mkdir(exist_ok=True)
+    pd.concat(tables).to_csv(REPORTS / "cutoffs.csv", index=False)
+    summary.to_csv(REPORTS / "summary.csv", index=False)
 
-# predict model
-target_pred = predict_model(model, X_test_scaled)
+    # Keep the model with the lowest cross-validation cost
+    winner = summary.loc[summary["cv_cost"].idxmin()]
+    joblib.dump({"model": trained[winner["model"]], "cutoff": winner["cutoff"]}, "fraud_model.joblib")
 
-# accuracy of model on the testing set
-accuracy, class_report =  evaluate_model(y_test, target_pred)
+    print("\nTest results:\n", summary.drop(columns="cv_cost").to_string(index=False))
+    print(f"\nChosen model: {winner['model']} at cutoff {winner['cutoff']}")
 
-'''
-print(f"Accuracy AFTER SMOTE: {accuracy}" "%\n")
 
-# classification report to measure how well the model is performing
-print("Classification Report AFTER SMOTE:\n", class_report)
-
-sns.heatmap(confusion_matrix(y_test, target_pred), annot=True, fmt='d', cmap='Blues')
-plt.title("Confusion Matrix AFTER SMOTE")
-plt.xlabel("Predicted")
-plt.ylabel("Actual")
-plt.show()
-'''
-prob = predict_proba(model, X_test_scaled)
-#print(prob[:5])      
-#print(prob.shape)
-fraud_probs = prob[:, 1]
-y_pred_70 = (fraud_probs > 0.7).astype(int)
-print(y_pred_70.sum())
-
-sns.heatmap(confusion_matrix(y_test, y_pred_70), annot=True, fmt='d', cmap='Blues')
-plt.title("Confusion Matrix cutoff 0.7")
-plt.xlabel("Predicted")
-plt.ylabel("Actual")
-plt.show()
+if __name__ == "__main__":
+    main()

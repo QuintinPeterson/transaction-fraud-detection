@@ -1,0 +1,7 @@
+model,setting,cutoff,caught,missed,false_alarms,test_cost,cv_cost
+Logistic regression,default,0.5,55,40,10,400500,
+Logistic regression,tuned,0.007,76,19,123,196150,541250.0
+Logistic regression + SMOTE,default,0.5,83,12,1482,194100,
+Logistic regression + SMOTE,tuned,0.85,81,14,417,160850,514800.0
+Random forest,default,0.5,70,25,7,250350,
+Random forest,tuned,0.03,79,16,230,171500,527750.0

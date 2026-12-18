@@ -1,5 +1,8 @@
-creditcard_fraud_detection.csv
+data/
 .venv/
+__pycache__/
+.pytest_cache/
+*.joblib
+.DS_Store
 detect_fraud.py
 data.ipynb
-scaler.joblib
